@@ -201,7 +201,7 @@
   .ai-level span:last-child { font-size: 7.4pt; color: var(--muted); }
 
   /* Proyectos */
-  .project + .project { margin-top: 7px; }
+  .project + .project { margin-top: 4px; }
   .project-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
   .project-title { font-size: 10.6pt; font-weight: 700; color: var(--ink); }
   .project-title span { font-weight: 400; color: var(--muted); }
@@ -359,18 +359,19 @@ const T = {
     },
     projects: [
       {
+        title: 'Inventario-POS', tagline: 'Punto de venta', url: 'github.com/Carlos-j24/Inventario-POS',
+        stack: 'Django REST · PostgreSQL · React 19 · TypeScript · PWA · Docker',
+        bullets: ['**En uso por un taller de motos.** Caja que vende sin internet, kardex con bloqueos y módulo de taller; **1.185 pruebas** y 13 specs con SDD.']
+      },
+      {
         title: 'MedAlert', tagline: 'Medicamentos y citas médicas', url: 'github.com/Carlos-j24/MedAlert',
         stack: 'Django REST · JWT · Vue 3 · TypeScript · Tailwind · Vitest · GitHub Actions',
-        bullets: ['App para cuidadores con alertas por WhatsApp, PDF por paciente y API REST con JWT y rate limiting.', '**71 pruebas** (47 Django, 24 Vitest) en CI con GitHub Actions; historias de usuario y UML.']
+        bullets: ['App para cuidadores con alertas por WhatsApp, PDF por paciente y API REST con JWT; **71 pruebas** en CI con GitHub Actions.']
       },
       {
         title: 'DevForge', tagline: 'Entorno de desarrollo con IA', url: 'github.com/Carlos-j24/DevForge',
         stack: 'PowerShell 7 · Pester · GitHub Actions · Spec-Driven Development',
-        bullets: ['Doctor diagnostica el entorno sin instalar nada; Init instala el arnés de IA según el stack.', '**116 pruebas** con Pester (PowerShell 7 y 5.1) en cada Pull Request.']
-      },
-      {
-        title: 'Diapasón', tagline: 'Editor de tablaturas con partitura sincronizada', status: 'en desarrollo',
-        stack: 'Vue 3 · TypeScript · Vite · Django', bullets: []
+        bullets: ['Doctor diagnostica el entorno sin instalar nada; Init instala el arnés de IA. **116 pruebas** con Pester en cada PR.']
       }
     ],
     experienceTitle: 'Experiencia',
@@ -424,18 +425,19 @@ const T = {
     },
     projects: [
       {
+        title: 'Inventario-POS', tagline: 'Point of sale', url: 'github.com/Carlos-j24/Inventario-POS',
+        stack: 'Django REST · PostgreSQL · React 19 · TypeScript · PWA · Docker',
+        bullets: ['**In use at a motorcycle repair shop.** Offline-ready register, locked stock ledger and a workshop module; **1,185 tests** and 13 specs with SDD.']
+      },
+      {
         title: 'MedAlert', tagline: 'Medications and appointments', url: 'github.com/Carlos-j24/MedAlert',
         stack: 'Django REST · JWT · Vue 3 · TypeScript · Tailwind · Vitest · GitHub Actions',
-        bullets: ['App for caregivers with WhatsApp alerts, a PDF per patient and a REST API with JWT and rate limiting.', '**71 tests** (47 Django, 24 Vitest) in CI with GitHub Actions; user stories and UML.']
+        bullets: ['App for caregivers with WhatsApp alerts, a PDF per patient and a REST API with JWT; **71 tests** in CI with GitHub Actions.']
       },
       {
         title: 'DevForge', tagline: 'AI-powered dev environment', url: 'github.com/Carlos-j24/DevForge',
         stack: 'PowerShell 7 · Pester · GitHub Actions · Spec-Driven Development',
-        bullets: ['Doctor checks the environment without installing anything; Init sets up the AI harness for the stack.', '**116 tests** with Pester (PowerShell 7 and 5.1) on every Pull Request.']
-      },
-      {
-        title: 'Diapasón', tagline: 'Tablature editor with synchronized sheet music', status: 'in progress',
-        stack: 'Vue 3 · TypeScript · Vite · Django', bullets: []
+        bullets: ['Doctor checks the environment without installing anything; Init sets up the AI harness. **116 Pester tests** on every PR.']
       }
     ],
     experienceTitle: 'Experience',
