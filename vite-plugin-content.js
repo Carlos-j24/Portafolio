@@ -36,7 +36,7 @@ const parseValue = (raw) => {
   return unquote(value)
 }
 
-const parseFrontMatter = (source) => {
+export const parseFrontMatter = (source) => {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/)
   if (!match) return { data: {}, body: source }
 
