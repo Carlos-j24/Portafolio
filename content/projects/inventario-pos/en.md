@@ -84,7 +84,7 @@ That's how prices are displayed in a hardware store. The register adds up totals
 
 ## Screenshots
 
-All with the demo data in the repo (`manage.py seed_demo`): a made-up hardware store with two weeks of sales.
+All with the demo data in the repo (`manage.py seed_demo`): a made-up hardware store with two weeks of sales and, for the workshop module, a made-up repair shop (`seed_demo --taller`). None of them show the real client's data.
 
 ![Register with a sale in progress of cement, cable by the meter and other products](/gallery/inventario-pos/caja.webp)
 
@@ -101,6 +101,18 @@ All with the demo data in the repo (`manage.py seed_demo`): a made-up hardware s
 ![Inbox of offline sales that need review](/gallery/inventario-pos/revision.webp)
 
 *An offline sale with a price different from the catalog's is flagged for review.*
+
+![Work order under repair with parts, labor and a change pending approval](/gallery/inventario-pos/taller-orden.webp)
+
+*Workshop: an order under repair. Whatever the customer hasn't approved yet stays in italics and keeps it from being marked ready.*
+
+![Upcoming maintenance with a button to message the owner on WhatsApp](/gallery/inventario-pos/taller-mantenimientos.webp)
+
+*Upcoming maintenance, worked out by date or by how many kilometers the bike rides, with a WhatsApp reminder.*
+
+![Daily summary with parts, workshop and bike wash sales, expenses and net profit](/gallery/inventario-pos/taller-resumen.webp)
+
+*Simple mode summary: parts, workshop, bike wash, expenses and net profit.*
 
 ## What I take away
 

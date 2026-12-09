@@ -84,7 +84,7 @@ Así se exhiben los precios en una ferretería. La caja suma totales y el backen
 
 ## Capturas
 
-Todas con los datos de demostración del repo (`manage.py seed_demo`): una ferretería inventada con dos semanas de ventas.
+Todas con los datos de demostración del repo (`manage.py seed_demo`): una ferretería inventada con dos semanas de ventas y, para el módulo de taller, un taller inventado (`seed_demo --taller`). Ninguna muestra datos del cliente real.
 
 ![Caja con una venta en curso de cemento, cable por metros y otros productos](/gallery/inventario-pos/caja.webp)
 
@@ -101,6 +101,18 @@ Todas con los datos de demostración del repo (`manage.py seed_demo`): una ferre
 ![Bandeja de ventas sin conexión que necesitan revisión](/gallery/inventario-pos/revision.webp)
 
 *Una venta hecha sin conexión con un precio distinto al del catálogo queda para revisión.*
+
+![Orden de trabajo en reparación con repuestos, mano de obra y un cambio por aprobar](/gallery/inventario-pos/taller-orden.webp)
+
+*Taller: una orden en reparación. Lo que el cliente aún no aprueba queda en cursiva y no deja marcarla como lista.*
+
+![Mantenimientos por vencer con el botón para escribirle al dueño por WhatsApp](/gallery/inventario-pos/taller-mantenimientos.webp)
+
+*Mantenimientos por vencer, calculados por fecha o por los kilómetros que anda la moto, con aviso por WhatsApp.*
+
+![Resumen del día con ventas de repuestos, taller y lavadero, gastos y ganancia neta](/gallery/inventario-pos/taller-resumen.webp)
+
+*Resumen de la versión sencilla: repuestos, taller, lavadero, gastos y ganancia neta.*
 
 ## Lo que me llevo
 
