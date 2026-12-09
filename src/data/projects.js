@@ -6,12 +6,12 @@ export const projects = [
     slug: 'inventario-pos',
     image: '/projects/inventario-pos.webp',
     description: {
-      en: 'Inventory and point of sale for hardware stores: warehouse, register with cash count, orders, reports and Colombian e-invoicing. Installable PWA whose register keeps selling offline and syncs without duplicating sales. 637 automated tests.',
-      es: 'Inventario y punto de venta para ferreterías: bodega, caja con arqueo, pedidos, reportes y facturación electrónica DIAN. PWA instalable cuya caja sigue vendiendo sin internet y sincroniza sin duplicar ventas. 637 tests automatizados.'
+      en: 'Inventory and point of sale for hardware stores and motorcycle repair shops: warehouse, register with cash count, work orders, maintenance reminders and Colombian e-invoicing. Installable PWA whose register keeps selling offline. Already in use at a motorcycle repair shop. 1,185 automated tests.',
+      es: 'Inventario y punto de venta para ferreterías y talleres de motos: bodega, caja con arqueo, órdenes de trabajo, mantenimientos y facturación electrónica DIAN. PWA instalable cuya caja sigue vendiendo sin internet. Ya lo usa un taller de motos. 1.185 tests automatizados.'
     },
     stack: ['Django REST', 'PostgreSQL', 'React 19', 'TypeScript', 'PWA', 'Docker'],
-    status: { en: 'In Development', es: 'En Desarrollo' },
-    statusClass: 'text-amber-400 border-amber-400/30 bg-amber-400/10',
+    status: { en: 'In Use', es: 'En Uso' },
+    statusClass: 'text-emerald-400 border-emerald-400/30 bg-emerald-400/10',
     accent: 'from-sky-500 to-cyan-400',
     demo: null,
     repo: 'https://github.com/Carlos-j24/Inventario-POS'

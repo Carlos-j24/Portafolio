@@ -55,7 +55,7 @@ export const translations = {
       evidenceTitle: 'Where you can see it',
       evidence: [
         { title: 'DevForge', text: 'Init installs the agent harness (AGENTS.md, CLAUDE.md, MEMORY.md) in any project, detecting its stack.', to: '/projects/devforge' },
-        { title: 'Inventario-POS', text: 'Seven specs with Spec-Driven Development and 637 automated tests: the AI writes code, tests and CI decide what gets in.', to: '/projects/inventario-pos' },
+        { title: 'Inventario-POS', text: 'Thirteen specs with Spec-Driven Development and 1,185 automated tests: the AI writes code, tests and CI decide what gets in.', to: '/projects/inventario-pos' },
         { title: 'MedAlert', text: 'A time zone bug became a rule in the project’s AGENTS.md so it never comes back.', to: '/projects/medalert' },
         { title: 'Blog: how I work with AI agents', text: 'The lessons from building DevForge: specs before prompts and tests as the only way out.', to: '/blog/devforge-ia-con-specs' }
       ]
@@ -164,7 +164,7 @@ export const translations = {
       evidenceTitle: 'Dónde se ve',
       evidence: [
         { title: 'DevForge', text: 'Init instala el arnés de agentes (AGENTS.md, CLAUDE.md, MEMORY.md) en cualquier proyecto, detectando su stack.', to: '/projects/devforge' },
-        { title: 'Inventario-POS', text: 'Siete specs con Spec-Driven Development y 637 tests automatizados: la IA programa, y las pruebas y el CI deciden qué entra.', to: '/projects/inventario-pos' },
+        { title: 'Inventario-POS', text: 'Trece specs con Spec-Driven Development y 1.185 tests automatizados: la IA programa, y las pruebas y el CI deciden qué entra.', to: '/projects/inventario-pos' },
         { title: 'MedAlert', text: 'Un bug de zona horaria quedó como regla en el AGENTS.md del proyecto para que no vuelva a entrar.', to: '/projects/medalert' },
         { title: 'Blog: cómo trabajo con agentes de IA', text: 'Lo que aprendí construyendo DevForge: specs antes que prompts y los tests como única puerta de salida.', to: '/blog/devforge-ia-con-specs' }
       ]
