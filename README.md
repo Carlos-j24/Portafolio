@@ -24,6 +24,7 @@ Portafolio personal desarrollado con Vue 3 y Vite, con estética de sistema/term
 - [@vueuse/motion](https://motion.vueuse.org/)
 - [Vue Router](https://router.vuejs.org/) (portada y páginas del blog)
 - [marked](https://marked.js.org/) (solo en el build, para el Markdown del blog)
+- [Vitest](https://vitest.dev/) (pruebas)
 
 ## 🚀 Desarrollo local
 
@@ -40,6 +41,22 @@ npm run build
 # Previsualizar el build
 npm run preview
 ```
+
+## ✅ Pruebas
+
+```bash
+npm test
+```
+
+Con [Vitest](https://vitest.dev/), en `tests/`. Revisan lo que más fácil se rompe al editar el contenido:
+
+- **Traducciones**: mismas claves en inglés y en español, sin textos vacíos.
+- **Contenido**: cada artículo y caso de estudio existe en los dos idiomas, con el front matter completo, las mismas capturas y sin imágenes rotas.
+- **Proyectos y trayectoria**: imágenes, casos de estudio y fechas válidas.
+- **CV**: los PDF existen y ni la fuente del CV ni el sitio traen un número de celular.
+- **Build**: `sitemap.xml`, `robots.txt` y las páginas de vista previa de cada artículo.
+
+GitHub Actions (`.github/workflows/ci.yml`) corre las pruebas y el build en cada pull request.
 
 ## ✍️ Escribir un artículo
 
